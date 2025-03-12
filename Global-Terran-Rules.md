@@ -83,13 +83,13 @@ This rule checks army-wide W/A upgrades for unit types available in the world
     def terran_very_hard_mission_weapon_armor_level(self, state: CollectionState) -> bool:
         return self.terran_army_weapon_armor_upgrade_min_level(state) >= self.get_very_hard_required_upgrade_level()
 ```
-Checks if the player has enough W/A for completing Very Hard missions, which is L3 for Standard and L2 for Advanced tactics. See Section 3.1.
+Checks if the player has enough W/A for completing Very Hard missions, which is L3 for Standard and L2 for Advanced tactics. See Section [3.1.](https://github.com/Ziktofel/Archipelago-SC2-logic/wiki/Global-Terran-Rules#31-wa-count)
 ### 3.2. Basic unit
 ```python
     def terran_common_unit(self, state: CollectionState) -> bool:
         return state.has_any(self.basic_terran_units, self.player)
 ```
-Checks if the player has any unit capable enough with dealing with enemy ground units and structures. See Section 1.
+Checks if the player has any unit capable enough with dealing with enemy ground units and structures. See Section [1.](https://github.com/Ziktofel/Archipelago-SC2-logic/wiki/Global-Terran-Rules#1-basic-units)
 ### 3.3. Low tech
 ```python
     def terran_early_tech(self, state: CollectionState):
@@ -182,7 +182,7 @@ Competent ground to air
             or self.terran_air_anti_air(state)
         )
 ```
-Any good anti air unit. See 3.5. and 3.7.
+Any good anti air unit. See [3.5.](https://github.com/Ziktofel/Archipelago-SC2-logic/wiki/Global-Terran-Rules#35-air-to-air) and [3.7.](https://github.com/Ziktofel/Archipelago-SC2-logic/wiki/Global-Terran-Rules#37-ground-to-air)
 ### 3.9. Any anti air
 ```python
     def terran_any_anti_air(self, state: CollectionState) -> bool:
@@ -287,7 +287,7 @@ Enough for maps with few air enemies
             defense_score += 2
         return defense_score
 ```
-Defense score for defense missions, See Defense Table (Section 2.)
+Defense score for defense missions, See Defense Table (Section [2.](https://github.com/Ziktofel/Archipelago-SC2-logic/wiki/Global-Terran-Rules#2-defense-table))
 ### 3.12. Competent Composition
 ```python
 def terran_competent_comp(self, state: CollectionState) -> bool:
