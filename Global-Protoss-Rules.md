@@ -349,7 +349,7 @@ def protoss_can_merge_dark_archon(self, state: CollectionState) -> bool:
         return state.has(item_names.DARK_ARCHON, self.player) or state.has_all({item_names.DARK_TEMPLAR, item_names.DARK_TEMPLAR_DARK_ARCHON_MELD}, self.player)
 ```
 Checks if the player can merge Dark Archons
-### Competent Comp
+### 3.25. Competent Comp
 ```python
     def protoss_competent_comp(self, state: CollectionState) -> bool:
         return (
@@ -361,7 +361,7 @@ Checks if the player can merge Dark Archons
         )
 ```
 See also Sections 3.3., 3.6., 3.17., 3.20., and 3.21.
-### 3.25. Heal
+### 3.26. Heal
 ```python
     def protoss_heal(self, state: CollectionState) -> bool:
         return (
