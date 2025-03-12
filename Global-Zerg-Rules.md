@@ -14,7 +14,7 @@ Advanced tactics:
         item_names.ABERRATION,
 ```
 There was proposal of removing Zerglings and Pygalisks from those lists as they don't work in most early missions than they do
-### 2. Defense Score
+## 2. Defense Score
 ```python
 zvx_defense_ratings = {
     # Note that this doesn't include Kerrigan because this is just for race swaps, which doesn't involve her (for now)
