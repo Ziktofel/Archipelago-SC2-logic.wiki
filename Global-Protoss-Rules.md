@@ -339,7 +339,7 @@ NOTE: Outdated, needs a revamp
     def protoss_can_merge_archon(self, state: CollectionState) -> bool:
         return (state.has_any({item_names.HIGH_TEMPLAR, item_names.SIGNIFIER}, self.player)
                 or state.has_all({item_names.ASCENDANT, item_names.ASCENDANT_ARCHON_MERGE}, self.player)
-                or state.has_all({item_names.DARK_TEMPLAR, item_names.DARK_TEMPLAR_DARK_ARCHON_MELD}, self.player)
+                or state.has_all({item_names.DARK_TEMPLAR, item_names.DARK_TEMPLAR_ARCHON_MERGE}, self.player)
                 )
 ```
 Check if the player can make Archons
